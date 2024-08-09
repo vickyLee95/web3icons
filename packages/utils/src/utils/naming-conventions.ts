@@ -49,7 +49,7 @@ export const kebabToCamel = (str: string) => {
  * @returns to PascalCase
  */
 export const toPascalCase = (str: string): string => {
-  const words = str.match(/[a-z]+/gi) || []
+  const words = str.match(/[a-z0-9]+/gi) || []
   return words
     .map(
       (word) => word.charAt(0).toUpperCase() + word.substring(1).toLowerCase(),
