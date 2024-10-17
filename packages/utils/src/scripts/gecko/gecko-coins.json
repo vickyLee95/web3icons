@@ -1,5 +1,33 @@
 [
   {
+    "id": "sensegenesis",
+    "symbol": "sense",
+    "name": "Sense"
+  },
+  {
+    "id": "amzcoinvault",
+    "symbol": "amz",
+    "name": "AMZCoin"
+  },
+  {
+    "id": "danchortoken",
+    "symbol": "usn",
+    "name": "USN"
+  },
+  {
+    "id": "apefi",
+    "name": "apefi",
+    "symbol": "apefi"
+  },
+  {
+    "id": "base",
+    "symbol": "base",
+    "name": "SwapBased",
+    "addresses": {
+      "base": "0xd07379a755a8f11b57610154861d694b2a0f615a"
+    }
+  },
+  {
     "id": "01coin",
     "symbol": "zoc",
     "name": "01coin"
@@ -38,11 +66,6 @@
     "id": "0x0-ai-ai-smart-contract",
     "symbol": "0x0",
     "name": "0x0.ai: AI Smart Contract"
-  },
-  {
-    "id": "0x404",
-    "symbol": "xfour",
-    "name": "0x404"
   },
   {
     "id": "0x678-landwolf-1933",
@@ -2155,11 +2178,6 @@
     "name": "ANyONe Protocol"
   },
   {
-    "id": "air-wing-token",
-    "symbol": "awt",
-    "name": "Air Wing Token"
-  },
-  {
     "id": "aiscii",
     "symbol": "aiscii",
     "name": "AISCII"
@@ -4028,11 +4046,6 @@
     "id": "arbitrum-exchange",
     "symbol": "arx",
     "name": "Arbidex"
-  },
-  {
-    "id": "arbitrumpad",
-    "symbol": "arbpad",
-    "name": "ArbitrumPad"
   },
   {
     "id": "arbius",
@@ -6500,11 +6513,6 @@
     "name": "BarbieCrashBandicootRFK88"
   },
   {
-    "id": "bark",
-    "symbol": "bark",
-    "name": "Bark"
-  },
-  {
     "id": "barkcoin",
     "symbol": "bark",
     "name": "BarkCoin"
@@ -8260,6 +8268,11 @@
     "name": "BITBEDR"
   },
   {
+    "id": "bitbonk",
+    "symbol": "bbonk",
+    "name": "BitBonk"
+  },
+  {
     "id": "bitbook-token",
     "symbol": "bbt",
     "name": "BitBook"
@@ -8743,11 +8756,6 @@
     "id": "bitrunes",
     "symbol": "brune",
     "name": "BitRunes"
-  },
-  {
-    "id": "bits-brc-20",
-    "symbol": "bits",
-    "name": "BITS (BRC-20)"
   },
   {
     "id": "bitscrunch-token",
@@ -9478,6 +9486,11 @@
     "id": "bluecore",
     "symbol": "bcor",
     "name": "BlueCore"
+  },
+  {
+    "id": "blue-eyed-dog",
+    "symbol": "blue",
+    "name": "blue eyed dog"
   },
   {
     "id": "bluefin",
@@ -16290,11 +16303,6 @@
     "name": "CrossCurve Stable"
   },
   {
-    "id": "crossdex",
-    "symbol": "cdx",
-    "name": "CrossDEX"
-  },
-  {
     "id": "crossfi",
     "symbol": "crfi",
     "name": "CrossFi"
@@ -17798,6 +17806,11 @@
     "id": "dbxen",
     "symbol": "dxn",
     "name": "DBXen"
+  },
+  {
+    "id": "dca420-meme-index",
+    "symbol": "dca",
+    "name": "DCA420 Meme Index"
   },
   {
     "id": "dcntrl-network",
@@ -19765,6 +19778,11 @@
     "name": "Dogai"
   },
   {
+    "id": "dogai-wtf",
+    "symbol": "dogai",
+    "name": "DOGAI"
+  },
+  {
     "id": "dogami",
     "symbol": "doga",
     "name": "Dogami"
@@ -19900,11 +19918,6 @@
     "name": "Doge Eat Doge"
   },
   {
-    "id": "doge-floki-2-0",
-    "symbol": "(dofi20",
-    "name": "DOGE FLOKI 2.0"
-  },
-  {
     "id": "doge-floki-coin",
     "symbol": "dofi",
     "name": "Doge Floki Coin [OLD]"
@@ -19943,6 +19956,11 @@
     "id": "doge-inu",
     "symbol": "dinu",
     "name": "Doge Inu"
+  },
+  {
+    "id": "doge-jones-industrial-average",
+    "symbol": "dji",
+    "name": "Doge Jones Industrial Average"
   },
   {
     "id": "doge-kaki",
@@ -22560,11 +22578,6 @@
     "name": "Tesla TSL"
   },
   {
-    "id": "energreen",
-    "symbol": "egrn",
-    "name": "Energreen"
-  },
-  {
     "id": "energy8",
     "symbol": "e8",
     "name": "Energy8"
@@ -22613,11 +22626,6 @@
     "id": "enigma",
     "symbol": "eng",
     "name": "Enigma"
-  },
-  {
-    "id": "enigma-gaming",
-    "symbol": "eng",
-    "name": "Enigma Gaming"
   },
   {
     "id": "enjincoin",
@@ -25705,11 +25713,6 @@
     "name": "Foxy"
   },
   {
-    "id": "fr33-gpt",
-    "symbol": "fr33",
-    "name": "FR33 GPT"
-  },
-  {
     "id": "fractal",
     "symbol": "fcl",
     "name": "Fractal"
@@ -27110,11 +27113,6 @@
     "name": "Gemach"
   },
   {
-    "id": "gem-ai",
-    "symbol": "gemai",
-    "name": "Gem AI"
-  },
-  {
     "id": "gembox",
     "symbol": "gem",
     "name": "gembox"
@@ -27900,6 +27898,11 @@
     "name": "gmichi"
   },
   {
+    "id": "gmika",
+    "symbol": "gmika",
+    "name": "GMika"
+  },
+  {
     "id": "gm-machine",
     "symbol": "gm",
     "name": "GM Machine"
@@ -28026,6 +28029,11 @@
   },
   {
     "id": "goatseus-maximus",
+    "symbol": "goat",
+    "name": "Goatseus Maximus"
+  },
+  {
+    "id": "goatseus-maximus-on-eth",
     "symbol": "goat",
     "name": "Goatseus Maximus"
   },
@@ -28275,11 +28283,6 @@
     "name": "Golden Kappa"
   },
   {
-    "id": "golden-paws",
-    "symbol": "gpaws",
-    "name": "Golden Paws"
-  },
-  {
     "id": "golden-token",
     "symbol": "gold",
     "name": "Golden"
@@ -28373,6 +28376,11 @@
     "id": "gong",
     "symbol": "gong",
     "name": "GONG"
+  },
+  {
+    "id": "gooby",
+    "symbol": "gooby",
+    "name": "Gooby"
   },
   {
     "id": "gooch",
@@ -32045,6 +32053,11 @@
     "name": "IMonster"
   },
   {
+    "id": "imonster-ai",
+    "symbol": "imon",
+    "name": "iMonster Ai"
+  },
+  {
     "id": "imov",
     "symbol": "imt",
     "name": "IMOV"
@@ -34825,6 +34838,11 @@
     "name": "KILT Protocol"
   },
   {
+    "id": "kima",
+    "symbol": "kima",
+    "name": "Kima"
+  },
+  {
     "id": "kimbo",
     "symbol": "kimbo",
     "name": "Kimbo"
@@ -35293,11 +35311,6 @@
     "id": "koala-ai",
     "symbol": "koko",
     "name": "KOALA AI"
-  },
-  {
-    "id": "kobe",
-    "symbol": "beef",
-    "name": "Kobe"
   },
   {
     "id": "kocaelispor-fan-token",
@@ -40515,11 +40528,6 @@
     "name": "Meow Coin"
   },
   {
-    "id": "meowgangs",
-    "symbol": "meowg",
-    "name": "MeowGangs"
-  },
-  {
     "id": "meowifhat",
     "symbol": "meowif",
     "name": "Meowifhat"
@@ -42275,6 +42283,11 @@
     "name": "Mohameme Bit Salman"
   },
   {
+    "id": "moji",
+    "symbol": "moji",
+    "name": "Moji"
+  },
+  {
     "id": "mojitoswap",
     "symbol": "mjt",
     "name": "MojitoSwap"
@@ -43052,7 +43065,7 @@
   {
     "id": "morpheus-labs",
     "symbol": "mind",
-    "name": "Morpheus Labs"
+    "name": "Morpheus Infrastructure Node"
   },
   {
     "id": "morpheus-network",
@@ -45675,11 +45688,6 @@
     "name": "Nose Candy"
   },
   {
-    "id": "noso",
-    "symbol": "noso",
-    "name": "Noso"
-  },
-  {
     "id": "nostalgia",
     "symbol": "nos",
     "name": "NOSTALGIA"
@@ -47910,6 +47918,11 @@
     "name": "OxyO2"
   },
   {
+    "id": "o-xyz",
+    "symbol": "o",
+    "name": "O.XYZ"
+  },
+  {
     "id": "ozone-chain",
     "symbol": "ozo",
     "name": "Ozone Chain"
@@ -49955,6 +49968,11 @@
     "name": "PIKA to PIKO ピカとピコ"
   },
   {
+    "id": "pike-finance",
+    "symbol": "p",
+    "name": "Pike Finance"
+  },
+  {
     "id": "pill",
     "symbol": "$pill",
     "name": "Pill"
@@ -51273,6 +51291,11 @@
     "id": "poopcoin-poop",
     "symbol": "poop",
     "name": "Poopcoin"
+  },
+  {
+    "id": "poor-doge",
+    "symbol": "pdoge",
+    "name": "Poor Doge"
   },
   {
     "id": "pooti-relaunch",
@@ -53065,11 +53088,6 @@
     "name": "Racoon"
   },
   {
-    "id": "rad",
-    "symbol": "rad",
-    "name": "RAD"
-  },
-  {
     "id": "rada-foundation",
     "symbol": "rada",
     "name": "RADA Foundation"
@@ -54295,6 +54313,11 @@
     "name": "RetaFi"
   },
   {
+    "id": "retard-ai",
+    "symbol": "retard",
+    "name": "RETARD AI"
+  },
+  {
     "id": "retard-coin",
     "symbol": "retard",
     "name": "Retard Coin"
@@ -54643,11 +54666,6 @@
     "id": "riser",
     "symbol": "ris",
     "name": "Riser"
-  },
-  {
-    "id": "risitas",
-    "symbol": "risita",
-    "name": "Risitas (OLD)"
   },
   {
     "id": "risitas-2",
@@ -56608,6 +56626,11 @@
     "id": "segment",
     "symbol": "sef",
     "name": "Segment Finance"
+  },
+  {
+    "id": "sei-fastusd",
+    "symbol": "fastusd",
+    "name": "Sei fastUSD"
   },
   {
     "id": "seifmoon",
@@ -59225,6 +59248,11 @@
     "name": "Solfiles"
   },
   {
+    "id": "solforge-fusion",
+    "symbol": "sfg",
+    "name": "SolForge Fusion"
+  },
+  {
     "id": "solfriends",
     "symbol": "friends",
     "name": "SolFriends"
@@ -59503,6 +59531,11 @@
     "id": "solv-protocol-solvbtc-bbn",
     "symbol": "solvbtc.bbn",
     "name": "Solv Protocol SolvBTC.BBN"
+  },
+  {
+    "id": "solv-protocol-solvbtc-core",
+    "symbol": "solvbtc.core",
+    "name": "Solv Protocol SolvBTC.CORE"
   },
   {
     "id": "solv-protocol-solvbtc-ena",
@@ -60093,11 +60126,6 @@
     "id": "sparkpoint-fuel",
     "symbol": "sfuel",
     "name": "SparkPoint Fuel"
-  },
-  {
-    "id": "sparks",
-    "symbol": "spk",
-    "name": "SparksPay"
   },
   {
     "id": "sparkswap",
@@ -60953,6 +60981,11 @@
     "id": "staked-yearn-ether",
     "symbol": "st-yeth",
     "name": "Staked Yearn Ether"
+  },
+  {
+    "id": "stakeease-restaked-eth",
+    "symbol": "sxeth",
+    "name": "StakeEase Restaked ETH"
   },
   {
     "id": "stakehouse-keth",
@@ -64020,11 +64053,6 @@
     "name": "The Cat Is Blue"
   },
   {
-    "id": "the-champcoin",
-    "symbol": "tcc",
-    "name": "The ChampCoin"
-  },
-  {
     "id": "the-citadel",
     "symbol": "citadel",
     "name": "The Citadel"
@@ -65005,6 +65033,11 @@
     "name": "Tochi Base"
   },
   {
+    "id": "todd",
+    "symbol": "todd",
+    "name": "todd"
+  },
+  {
     "id": "toding-protocol",
     "symbol": "toding",
     "name": "ToDing Protocol"
@@ -65568,11 +65601,6 @@
     "id": "torq-swap",
     "symbol": "tqs",
     "name": "Torq Swap"
-  },
-  {
-    "id": "torque",
-    "symbol": "torq",
-    "name": "Torque"
   },
   {
     "id": "torsy",
@@ -66755,6 +66783,11 @@
     "name": "Uhive"
   },
   {
+    "id": "uhosu",
+    "symbol": "uhosu",
+    "name": "Uhosu"
+  },
+  {
     "id": "uk-real-estate",
     "symbol": "ukre",
     "name": "UK Real Estate"
@@ -67225,9 +67258,9 @@
     "name": "Universal ETH"
   },
   {
-    "id": "universal-liquidity-union",
-    "symbol": "ulu",
-    "name": "Universal Liquidity Union"
+    "id": "universal-health-token",
+    "symbol": "uht",
+    "name": "Universal Health Token"
   },
   {
     "id": "universe-xyz",
@@ -67403,6 +67436,11 @@
     "id": "updog",
     "symbol": "updog",
     "name": "UpDog"
+  },
+  {
+    "id": "updog-apt",
+    "symbol": "updog",
+    "name": "UPDOG"
   },
   {
     "id": "upfi-network",
@@ -68490,6 +68528,11 @@
     "name": "Vestate"
   },
   {
+    "id": "vested-xor",
+    "symbol": "vxor",
+    "name": "Vested XOR"
+  },
+  {
     "id": "vestige",
     "symbol": "vest",
     "name": "Vestige"
@@ -69250,6 +69293,11 @@
     "name": "WaifuAI"
   },
   {
+    "id": "waifu-sol",
+    "symbol": "$waifu",
+    "name": "Waifu"
+  },
+  {
     "id": "waka-flocka",
     "symbol": "flocka",
     "name": "Waka Flocka"
@@ -69558,6 +69606,11 @@
     "id": "water-rabbit",
     "symbol": "war",
     "name": "Water Rabbit"
+  },
+  {
+    "id": "wat-if",
+    "symbol": "if",
+    "name": "wat if"
   },
   {
     "id": "wattton",
@@ -70420,6 +70473,11 @@
     "name": "Witnet"
   },
   {
+    "id": "wizard-cat",
+    "symbol": "wizard",
+    "name": "Wizard Cat"
+  },
+  {
     "id": "wizardia",
     "symbol": "wzrd",
     "name": "Wizardia"
@@ -70730,6 +70788,11 @@
     "name": "WorldLand"
   },
   {
+    "id": "world-liberty-financial",
+    "symbol": "wlfi",
+    "name": "World Liberty Financial"
+  },
+  {
     "id": "world-mobile-token",
     "symbol": "wmtx",
     "name": "World Mobile Token"
@@ -70833,6 +70896,11 @@
     "id": "wrapped-algo",
     "symbol": "xalgo",
     "name": "Wrapped ALGO"
+  },
+  {
+    "id": "wrapped-alliance-kayen",
+    "symbol": "wall",
+    "name": "Wrapped Alliance (Kayen)"
   },
   {
     "id": "wrapped-ampleforth",
@@ -71853,11 +71921,6 @@
     "id": "xborg",
     "symbol": "xbg",
     "name": "XBorg"
-  },
-  {
-    "id": "xbot",
-    "symbol": "xbot",
-    "name": "XBot"
   },
   {
     "id": "xbtsg_astrovault",
